@@ -18,7 +18,7 @@
 
 Сервис оценки автомобилей на торгах по банкротству. По параметрам лота он показывает ориентир по стартовой цене, вероятность продажи на первых торгах и диапазон итоговой цены. На отложенных торгах медианная ошибка прогноза без стартовой цены составила 26,7% против 34,4% у базового метода.
 
-`Python` · `pandas` · `NumPy` · `scikit-learn` · `CatBoost` · `PyArrow / Parquet` · `FastAPI` · `Uvicorn` · `HTML / CSS / JavaScript`
+`Python` · `pandas` · `NumPy` · `scikit-learn` · `CatBoost` · `PyArrow / Parquet` · `FastAPI` · `Uvicorn` · `HTML / CSS / JS`
 
 ### [Online Earthquake Detector](https://github.com/camel-1984/online-earthquake-detector)
 
@@ -43,6 +43,18 @@
 Микросервисный бэкенд автосалона для заказов, каталога и тест-драйвов. Сервис заказов проверяет наличие по gRPC. После оплаты событие сохраняется в Transactional Outbox и через RabbitMQ передаётся на склад. Сценарии заказов и склада покрыты интеграционными тестами.
 
 `Java 21` · `Spring Boot` · `PostgreSQL` · `gRPC` · `RabbitMQ` · `Keycloak / JWT` · `Liquibase` · `OpenAPI` · `Gradle` · `Docker Compose` · `JUnit 5` · `Testcontainers`
+
+### [Kultura](https://github.com/camel-1984/kultura)
+
+Офлайн-дневник тренировок, питания и восстановления. Можно выбрать программу, записать подходы и рабочие веса и отслеживать прогресс. История версий сохраняет план, который действовал в день тренировки.
+
+`TypeScript` · `React` · `Vite` · `Electron` · `Node.js` · `SQLite` · `Playwright`
+
+### [Bludo](https://github.com/camel-1984/bludo)
+
+Фотодневник приготовленных блюд для macOS. Снимки можно добавить пачкой из Finder или выбрать в медиатеке, подписать и упорядочить по датам. Если один файл не читается, остальные фотографии всё равно попадают в ленту.
+
+`Swift` · `SwiftUI` · `PhotoKit` · `Image I/O` · `Swift Package Manager` · `Swift Testing`
 
 ## Учебные проекты
 
