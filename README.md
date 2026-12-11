@@ -51,8 +51,6 @@
 ![MCP](https://img.shields.io/badge/MCP-475569?style=flat-square)
 ![Ollama](https://img.shields.io/badge/Ollama-333333?style=flat-square&logo=ollama&logoColor=white)
 
-Prompt engineering, harness engineering, собственные skills, мультиагентные сценарии и локальные LLM.
-
 ## Проекты
 
 ### [Voice Denoise](https://github.com/camel-1984/voice-denoise)
