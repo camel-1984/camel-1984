@@ -22,11 +22,15 @@
 **ML и данные**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Datasets](https://img.shields.io/badge/Datasets-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![PEFT](https://img.shields.io/badge/PEFT-475569?style=flat-square)
+![TRL](https://img.shields.io/badge/TRL-475569?style=flat-square)
+![LoRA](https://img.shields.io/badge/LoRA-7456B8?style=flat-square)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=black)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=black)
-![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-00684A?style=flat-square&logo=mongodb&logoColor=white)
@@ -48,10 +52,21 @@
 
 ![Codex](https://img.shields.io/badge/Codex-18181B?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-475569?style=flat-square)
 ![Ollama](https://img.shields.io/badge/Ollama-333333?style=flat-square&logo=ollama&logoColor=white)
 
 ## Проекты
+
+### [Qwen Fine-Tuning](https://github.com/camel-1984/qwen-fine-tuning)
+
+Сравнение исходной Qwen2.5-0.5B-Instruct, полного дообучения, обучения двух последних блоков и LoRA на задаче генерации русскоязычных поздравлений. В 22 запусках исследованы гиперпараметры, размер батча и переобучение. На 20 тестовых запросах при слепой оценке LLM по четырём критериям полностью прошли проверку 7 ответов Full, 1 LoRA и ни одного Base и last2; меньший validation loss не всегда означал лучшую генерацию.
+
+`Python` · `PyTorch` · `Hugging Face Transformers` · `Datasets` · `PEFT` · `TRL` · `LoRA` · `Jupyter`
+
+### [Car Dealer](https://github.com/camel-1984/car-dealer)
+
+Микросервисный бэкенд автосалона для заказов, каталога и тест-драйвов. Сервис заказов проверяет наличие по gRPC. После оплаты событие сохраняется в Transactional Outbox и через RabbitMQ передаётся на склад. Сценарии заказов и склада покрыты интеграционными тестами.
+
+`Java 21` · `Spring Boot` · `PostgreSQL` · `gRPC` · `RabbitMQ` · `Keycloak / JWT` · `Liquibase` · `OpenAPI` · `Gradle` · `Docker Compose` · `JUnit 5` · `Testcontainers`
 
 ### [Voice Denoise](https://github.com/camel-1984/voice-denoise)
 
@@ -63,19 +78,13 @@
 
 Сервис оценки автомобилей на торгах по банкротству. По параметрам лота он показывает ориентир по стартовой цене, вероятность продажи на первых торгах и диапазон итоговой цены. На отложенных торгах медианная ошибка прогноза без стартовой цены составила 26,7% против 34,4% у базового метода.
 
-`Python` · `pandas` · `NumPy` · `scikit-learn` · `CatBoost` · `PyArrow / Parquet` · `FastAPI` · `Uvicorn` · `HTML / CSS / JS`
+`Python` · `pandas` · `NumPy` · `scikit-learn` · `PyArrow / Parquet` · `FastAPI` · `Uvicorn` · `HTML / CSS / JS`
 
 ### [Online Earthquake Detector](https://github.com/camel-1984/online-earthquake-detector)
 
 Детектор сильной тряски, который обновляет оценку по мере поступления сигналов сейсмостанций. На отложенной выборке он предупредил вовремя в 13 из 21 случая, когда предупреждение было возможно. В одном эпизоде запас составил 3,03 секунды.
 
-`Python` · `pandas` · `NumPy` · `SciPy` · `scikit-learn` · `CatBoost` · `joblib` · `Jupyter`
-
-### [Smart Scale Debunk](https://github.com/camel-1984/smart-scale-debunk)
-
-Обратный инжиниринг умных весов как чёрного ящика. На девяти поздних замерах линейная модель по одной массе воспроизвела показания процента жира со средней абсолютной ошибкой 0,199 п.п. против 1,276 п.п. у прогноза по среднему.
-
-`Python` · `SciPy` · `JupyterLab` · `uv` · `unittest`
+`Python` · `pandas` · `NumPy` · `SciPy` · `scikit-learn` · `joblib` · `Jupyter`
 
 ### [Road Crash Analysis](https://github.com/camel-1984/road-crash-analysis)
 
@@ -83,11 +92,13 @@
 
 `Python` · `pandas` · `NumPy` · `SciPy` · `scikit-learn` · `H3` · `Plotly` · `Matplotlib` · `Streamlit` · `Jupyter`
 
-### [Car Dealer](https://github.com/camel-1984/car-dealer)
+## Другие проекты
 
-Микросервисный бэкенд автосалона для заказов, каталога и тест-драйвов. Сервис заказов проверяет наличие по gRPC. После оплаты событие сохраняется в Transactional Outbox и через RabbitMQ передаётся на склад. Сценарии заказов и склада покрыты интеграционными тестами.
+### [Smart Scale Debunk](https://github.com/camel-1984/smart-scale-debunk)
 
-`Java 21` · `Spring Boot` · `PostgreSQL` · `gRPC` · `RabbitMQ` · `Keycloak / JWT` · `Liquibase` · `OpenAPI` · `Gradle` · `Docker Compose` · `JUnit 5` · `Testcontainers`
+Обратный инжиниринг умных весов как чёрного ящика. На девяти поздних замерах линейная модель по одной массе воспроизвела показания процента жира со средней абсолютной ошибкой 0,199 п.п. против 1,276 п.п. у прогноза по среднему.
+
+`Python` · `SciPy` · `JupyterLab` · `uv` · `unittest`
 
 ### [Kultura](https://github.com/camel-1984/kultura)
 
