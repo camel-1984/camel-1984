@@ -50,6 +50,7 @@
 
 **ИИ и агентные инструменты**
 
+![Qwen](https://img.shields.io/badge/Qwen-615CED?style=flat-square)
 ![Codex](https://img.shields.io/badge/Codex-18181B?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-333333?style=flat-square&logo=ollama&logoColor=white)
@@ -68,17 +69,17 @@
 
 `Java 21` · `Spring Boot` · `PostgreSQL` · `gRPC` · `RabbitMQ` · `Keycloak / JWT` · `Liquibase` · `OpenAPI` · `Gradle` · `Docker Compose` · `JUnit 5` · `Testcontainers`
 
-### [Voice Denoise](https://github.com/camel-1984/voice-denoise)
-
-Шумоподавление речи с помощью полносвязной и свёрточной нейросетей. Сравнение на 210 отложенных записях показало, что FFN улучшила оценку разборчивости речи при снижении SI-SDR. В репозитории можно послушать один фрагмент до обработки и после обеих моделей.
-
-`Python` · `PyTorch` · `NumPy` · `SciPy` · `SoundFile` · `pystoi` · `STFT`
-
 ### [Arbitration](https://github.com/camel-1984/arbitration)
 
 Сервис оценки автомобилей на торгах по банкротству. По параметрам лота он показывает ориентир по стартовой цене, вероятность продажи на первых торгах и диапазон итоговой цены. На отложенных торгах медианная ошибка прогноза без стартовой цены составила 26,7% против 34,4% у базового метода.
 
 `Python` · `pandas` · `NumPy` · `scikit-learn` · `PyArrow / Parquet` · `FastAPI` · `Uvicorn` · `HTML / CSS / JS`
+
+### [Voice Denoise](https://github.com/camel-1984/voice-denoise)
+
+Шумоподавление речи с помощью полносвязной и свёрточной нейросетей. Сравнение на 210 отложенных записях показало, что FFN улучшила оценку разборчивости речи при снижении SI-SDR. В репозитории можно послушать один фрагмент до обработки и после обеих моделей.
+
+`Python` · `PyTorch` · `NumPy` · `SciPy` · `SoundFile` · `pystoi` · `STFT`
 
 ### [Online Earthquake Detector](https://github.com/camel-1984/online-earthquake-detector)
 
