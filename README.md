@@ -8,8 +8,6 @@
 
 ## Технологии в проектах
 
-В разделе собраны технологии из проектов и инструменты, знакомые по практике. C++ и JavaScript использовались преимущественно с помощью ИИ.
-
 **Языки**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
