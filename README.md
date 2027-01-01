@@ -166,7 +166,7 @@
 
 ## Учебные проекты
 
-- [Machine Learning](https://github.com/camel-1984/itmo-machine-learning) — классические модели, нейросеть на NumPy и поиск по тексту.
+- [Machine Learning](https://github.com/camel-1984/itmo-machine-learning) — классические модели, нейросети и поиск по тексту.
 - [C++](https://github.com/camel-1984/itmo-cpp) — интерпретатор ITMOScript, контейнеры и планировщик задач с зависимостями.
 - [C#](https://github.com/camel-1984/itmo-csharp) — объектно-ориентированное проектирование, консольный навигатор и система банкомата.
 - [Algorithms and Data Structures](https://github.com/camel-1984/itmo-algorithms-and-data-structures) — обходы графов, кратчайшие пути и остовные деревья.
