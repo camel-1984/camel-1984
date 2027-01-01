@@ -8,10 +8,13 @@
 
 ## Технологии в проектах
 
+В разделе собраны технологии из проектов и инструменты, знакомые по практике. C++ и JavaScript использовались преимущественно с помощью ИИ.
+
 **Языки**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square)
@@ -22,14 +25,23 @@
 **ML и данные**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Hugging Face Transformers](https://img.shields.io/badge/Hugging_Face_Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Datasets](https://img.shields.io/badge/Datasets-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![PEFT](https://img.shields.io/badge/PEFT-475569?style=flat-square)
 ![TRL](https://img.shields.io/badge/TRL-475569?style=flat-square)
 ![LoRA](https://img.shields.io/badge/LoRA-7456B8?style=flat-square)
+![Classical ML](https://img.shields.io/badge/Classical_ML-3268A8?style=flat-square)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-006D77?style=flat-square)
+![NLP](https://img.shields.io/badge/NLP-6146A5?style=flat-square)
+![LLM](https://img.shields.io/badge/LLM-B84A20?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-3268A8?style=flat-square)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=black)
+![PyArrow](https://img.shields.io/badge/PyArrow-3268A8?style=flat-square)
+![Parquet](https://img.shields.io/badge/Parquet-006D77?style=flat-square)
+![ETL](https://img.shields.io/badge/ETL-6146A5?style=flat-square)
+![SoundFile](https://img.shields.io/badge/SoundFile-B84A20?style=flat-square)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=black)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
@@ -38,20 +50,52 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-00684A?style=flat-square&logo=mongodb&logoColor=white)
+![Liquibase](https://img.shields.io/badge/Liquibase-2962A7?style=flat-square)
 
-**Бэкенд и инфраструктура**
+**Бэкенд**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Uvicorn](https://img.shields.io/badge/Uvicorn-3268A8?style=flat-square)
+![Java Core](https://img.shields.io/badge/Java_Core-006D77?style=flat-square)
+![Spring](https://img.shields.io/badge/Spring-397D36?style=flat-square&logo=spring&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring MVC](https://img.shields.io/badge/Spring_MVC-397D36?style=flat-square)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-246B52?style=flat-square)
+![Spring Security](https://img.shields.io/badge/Spring_Security-457B27?style=flat-square)
+![Hibernate](https://img.shields.io/badge/Hibernate-397D36?style=flat-square)
+![JDBC](https://img.shields.io/badge/JDBC-246B52?style=flat-square)
+![MapStruct](https://img.shields.io/badge/MapStruct-457B27?style=flat-square)
+![Lombok](https://img.shields.io/badge/Lombok-397D36?style=flat-square)
+![SOLID](https://img.shields.io/badge/SOLID-3268A8?style=flat-square)
+![AOP](https://img.shields.io/badge/AOP-246B52?style=flat-square)
 ![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
 ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
+
+**API и интеграции**
+
+![HTTP](https://img.shields.io/badge/HTTP-3268A8?style=flat-square)
+![REST](https://img.shields.io/badge/REST-006D77?style=flat-square)
+![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-6146A5?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-B84A20?style=flat-square)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-3268A8?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-006D77?style=flat-square)
+
+**Инфраструктура и инструменты разработки**
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![SSH](https://img.shields.io/badge/SSH-315368?style=flat-square)
 ![nginx](https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-3268A8?style=flat-square)
+![Gradle](https://img.shields.io/badge/Gradle-006D77?style=flat-square)
+![Maven](https://img.shields.io/badge/Maven-6146A5?style=flat-square)
+![JUnit](https://img.shields.io/badge/JUnit-B84A20?style=flat-square)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-3268A8?style=flat-square)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-006D77?style=flat-square)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 **ИИ и агентные инструменты**
@@ -60,6 +104,12 @@
 ![Codex](https://img.shields.io/badge/Codex-18181B?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-333333?style=flat-square&logo=ollama&logoColor=white)
+![Skills](https://img.shields.io/badge/Skills-3268A8?style=flat-square)
+![Plugins](https://img.shields.io/badge/Plugins-006D77?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-6146A5?style=flat-square)
+![Tool Calling](https://img.shields.io/badge/Tool_Calling-B84A20?style=flat-square)
+![Subagents](https://img.shields.io/badge/Subagents-3268A8?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-006D77?style=flat-square)
 
 ## Проекты
 
